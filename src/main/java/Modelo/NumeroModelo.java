@@ -10,6 +10,7 @@ public class NumeroModelo {
     public NumeroModelo() {
     }
 
+    
     public NumeroModelo(int numero1, int numero2, int numero3) {
         this.numero1 = numero1;
         this.numero2 = numero2;
