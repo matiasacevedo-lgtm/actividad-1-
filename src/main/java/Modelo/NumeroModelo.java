@@ -1,0 +1,76 @@
+package Modelo;
+
+public class NumeroModelo {
+    //atributos
+
+    private int numero1;
+    private int numero2;
+    private int numero3;
+
+    public NumeroModelo() {
+    }
+
+    public NumeroModelo(int numero1, int numero2, int numero3) {
+        this.numero1 = numero1;
+        this.numero2 = numero2;
+        this.numero3 = numero3;
+
+    }
+
+    //getters y los setters
+    public int getNumero1() {
+        return numero1;
+    }
+
+    public void setNumero1(int numero1) {
+        this.numero1 = numero1;
+    }
+
+    public int getNumero2() {
+        return numero2;
+    }
+
+    public void setNumero2(int numero2) {
+        this.numero2 = numero2;
+    }
+
+    public int getNumero3() {
+        return numero3;
+    }
+
+    public void setNumero3(int numero3) {
+        this.numero3 = numero3;
+    }
+
+    public int calcularMayor() {
+        int mayor = this.numero1;
+        if (this.numero2 > mayor) {
+            mayor = this.numero2;
+        }
+        if (this.numero3 > mayor) {
+            mayor = this.numero3;
+        }
+
+        return mayor;
+
+    }
+
+    //sistma para calcular numeros iguales
+    public String calcularIgualdad() {
+        String igualdad = "";
+        if (this.numero1 != this.numero2 && this.numero3 != this.numero1
+                && this.numero3 != this.numero2) {
+            igualdad = "Todos los numeros son diferentes";
+        } else if (this.numero3 == this.numero1 && this.numero1 == this.numero2) {
+            igualdad = "Los tres numeros son iguales";
+        } else if (this.numero3 == this.numero2) {
+            igualdad = "el numero" + this.numero3 + "se repite";
+        } else if (this.numero1 == this.numero2) {
+            igualdad = "el numero" + this.numero1 + "se repite";
+        } else if (this.numero1 == this.numero3) {
+            igualdad = "el numero" + this.numero1 + "se repite";
+        }
+        return igualdad;
+    }
+
+}
