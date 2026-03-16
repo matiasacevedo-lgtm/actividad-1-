@@ -72,6 +72,7 @@ public class NumeroModelo {
         } else if (this.numero1 == this.numero3) {
             igualdad = "el numero" + this.numero1 + "se repite";
         }
+        
         return igualdad;
     }
 

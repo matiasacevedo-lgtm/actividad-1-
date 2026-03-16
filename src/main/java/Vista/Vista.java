@@ -21,6 +21,7 @@ public class Vista {
         System.out.println("<................................>");
         System.out.println("<el número mayor de los tres números es: " + mayor);
         System.out.println("<................................>");
+        System.out.println("cambio");
     }
 
     public void mostrarIguales(String igualdad) {
