@@ -4,8 +4,9 @@ public class NumeroModelo {
     //atributos
 
     private int numero1;
-    private int numero2;
     private int numero3;
+    private int numero2;
+    
 
     public NumeroModelo() {
     }
